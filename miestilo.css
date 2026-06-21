@@ -1,0 +1,28 @@
+.subrayado{
+    color:#00aa00;
+    text-decoration:underline}
+    .tachado{
+        color:#00aa00;
+        text-decoration:line-through }
+
+#cabecera  {
+font-family:Helvetica;
+font-size:30px;
+text-align:center;
+color:#b849e0;
+background-color:#bbbbbb;
+}
+#cuerpo{
+font-family:Arial;
+font-size:20px;
+text-align:justify;
+color:#000000;
+;
+}
+#pie   {
+font-family:Verdana;
+font-size:15px;
+font-style:italic;
+text-align:left;
+color:#dc2222;
+}
